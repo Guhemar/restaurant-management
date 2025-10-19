@@ -7,7 +7,37 @@
 ![Maven](https://img.shields.io/badge/Maven-4.0.0-red)
 ![Flyway](https://img.shields.io/badge/Flyway-✓-green)
 
-Este projeto é a resolução do Tech Challenge da FIAP, desenvolvido em: Java, Spring Boot, MySQL e Docker.
+
+## Índice
+- [Sobre o Projeto](#sobre-o-projeto)
+- [Tecnologias Utilizadas](#tecnologias-utilizadas)
+- [Como Utilizar](#como-utilizar)
+  - [Pré-requisitos](#pré-requisitos)
+  - [Variáveis de Ambiente](#variáveis-de-ambiente)
+  - [Executando a Aplicação](#executando-a-aplicação)
+- [Arquitetura do Projeto](#arquitetura-do-projeto)
+- [Comandos Auxiliares](#comandos-auxiliares)
+
+
+## Sobre o projeto
+
+Este projeto é a resolução do Tech Challenge da pós-graduação FIAP, desenvolvido em colaboração com meus colegas. O objetivo do projeto é criar um back-end para gerenciamento de restaurantes e seus cardápios, incluindo autenticação e autorização de usuários e um CRUD completo para restaurantes, itens do menu e usuários.
+
+## Tecnologias utilizadas
+
+1. Principais:
+Java, Spring Boot, MySQL, Docker
+
+2. Complementares:
+Spring Security / JWT
+Spring Data JPA / Hibernate
+Flyway (migração de banco de dados)
+Springdoc OpenAPI / Swagger (documentação de API)
+Bean Validation (Jakarta Validation)
+Clean Architecture (camadas: Domínio, Aplicação, Infraestrutura, Apresentação)
+Docker Compose
+JUnit / Mockito (testes unitários e de integração)
+Jacoco (relatórios de cobertura de testes)
 
 ## Como Utilizar
 
@@ -94,7 +124,7 @@ O projeto utiliza um processo de build em múltiplas etapas:
 
 O projeto utiliza MySQL 8.0 com Flyway para migrações. As migrações estão localizadas em `src/main/resources/db/migration`.
 
-## Comando auxliares
+## Comandos auxiliares
 
 - Buildar o projeto sem cache
 ```bash
